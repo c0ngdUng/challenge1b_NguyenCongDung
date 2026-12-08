@@ -11,7 +11,8 @@ RUN sed -ri 's!/var/www/html!${APACHE_DOCUMENT_ROOT}!g' /etc/apache2/sites-avail
     && a2enconf classroom
 WORKDIR /var/www/html
 COPY . .
-RUN composer install --no-dev --prefer-dist --no-interaction --optimize-autoloader --no-scripts \
+RUN mkdir -p storage/framework/views storage/framework/sessions storage/framework/cache/data storage/logs bootstrap/cache \
+    && composer install --no-dev --prefer-dist --no-interaction --optimize-autoloader --no-scripts \
     && php artisan package:discover --ansi \
     && chown -R www-data:www-data storage bootstrap/cache \
     && chmod +x docker/start.sh
