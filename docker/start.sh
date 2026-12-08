@@ -9,4 +9,5 @@ chown -R www-data:www-data "${UPLOAD_ROOT:-/var/www/html/storage/app/private}" s
 php artisan migrate --force
 php artisan db:seed --force
 php artisan optimize
-exec apache2-foreground
+apache2ctl -t -D FOREGROUND
+exec apache2ctl -D FOREGROUND
