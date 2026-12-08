@@ -72,6 +72,8 @@ Chi tiết cài native, Docker, Railway và backup: [DEPLOYMENT.md](docs/DEPLOYM
   Nếu cấm cả tên file gốc thì mâu thuẫn với đề bài.
 - TXT phải có nội dung UTF-8, tối đa 1 MB; tài liệu/bài nộp tối đa 10 MB.
   Cho phép TXT, PDF, DOC, DOCX, ZIP, PNG, JPG, kiểm tra cả MIME và extension.
+  Riêng TXT challenge kiểm tra trực tiếp UTF-8, nội dung không rỗng/không NUL
+  và tên `.txt`: một bài thơ hợp lệ có thể được libmagic nhận là `text/x-asm`.
 - Hồ sơ không hiển thị password/hash. Mật khẩu mới tối thiểu 8 ký tự; sinh viên
   đổi mật khẩu cần nhập mật khẩu hiện tại. Tài khoản demo vẫn dùng mật khẩu đề yêu cầu.
 
