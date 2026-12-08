@@ -1,0 +1,29 @@
+{
+  "public_url": "https://challenge1b-ncd-production.up.railway.app",
+  "public_verified": true,
+  "browser_demo_passed": true,
+  "verified_at": "2026-12-08T05:28:53.141182+00:00",
+  "framework": "Laravel 13.45.0",
+  "local_php": "8.4.28",
+  "local_mysql": "8.4.9",
+  "production_db": "MySQL 8 via Railway private network",
+  "database": "challenge1b_ncd",
+  "deployment_id": "640ca6a4-a4ab-4404-8c67-252f82d7f1c9",
+  "deployment_status": "SUCCESS",
+  "runtime_commit": "dbaabc2",
+  "runtime_matches_handover": true,
+  "phpunit_tests": 21,
+  "phpunit_assertions": 358,
+  "sql_import_verified": true,
+  "public_acceptance_passed": true,
+  "secure_cookie_and_csrf_verified": true,
+  "persistence_verified": true,
+  "persistence_summary": "Sau restart Railway đã xác nhận tiến trình container mới, teacher2 đăng nhập lại; đề bài và bài làm tải đúng SHA-256 nội dung trước restart; trang challenge còn gợi ý, chưa mở nội dung; TXT private vẫn tồn tại trên volume.",
+  "persistent_file_counts": {
+    "challenge_txt_count": 1,
+    "assignment_file_count": 2,
+    "submission_file_count": 2
+  },
+  "hosting_exception": "000webhost đã đóng cửa; người dùng đã chọn Railway. Tên logical challenge1_ncd, service/hostname challenge1b-ncd.",
+  "trial_limit": "Railway trial/usage credit hữu hạn; không nâng gói trả phí."
+}

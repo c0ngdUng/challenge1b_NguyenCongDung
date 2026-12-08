@@ -1,0 +1,15 @@
+{
+  "url": "https://challenge1b-ncd-production.up.railway.app",
+  "checks": {
+    "/up": 200,
+    "/login": 200,
+    "/.env": 404,
+    "/database/challenge1b.sql": 404,
+    "/storage/app/private/file.txt": 404,
+    "/vendor/autoload.php": 404,
+    "missing_csrf": 419
+  },
+  "secure_cookies": true,
+  "security_headers": true,
+  "checked_at": "2026-12-08T05:17:25.919914+00:00"
+}

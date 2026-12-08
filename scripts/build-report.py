@@ -39,8 +39,8 @@ pdfmetrics.registerFont(TTFont("Arial", str(font_dir / "arial.ttf")))
 pdfmetrics.registerFont(TTFont("Arial-Bold", str(font_dir / "arialbd.ttf")))
 styles = getSampleStyleSheet()
 styles.add(ParagraphStyle("VN", fontName="Arial", fontSize=9, leading=14, spaceAfter=7))
-styles.add(ParagraphStyle("VNH1", fontName="Arial-Bold", fontSize=15, leading=21, textColor=colors.HexColor("#174c40"), spaceBefore=15, spaceAfter=10))
-styles.add(ParagraphStyle("VNH2", fontName="Arial-Bold", fontSize=11, leading=17, spaceBefore=10, spaceAfter=7))
+styles.add(ParagraphStyle("VNH1", fontName="Arial-Bold", fontSize=15, leading=21, textColor=colors.HexColor("#174c40"), spaceBefore=15, spaceAfter=10, keepWithNext=True))
+styles.add(ParagraphStyle("VNH2", fontName="Arial-Bold", fontSize=11, leading=17, spaceBefore=10, spaceAfter=7, keepWithNext=True))
 styles.add(ParagraphStyle("VNTitle", fontName="Arial-Bold", fontSize=25, leading=33, textColor=colors.HexColor("#174c40"), spaceAfter=20))
 story = []
 

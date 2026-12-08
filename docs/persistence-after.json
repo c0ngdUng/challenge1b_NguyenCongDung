@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "file_content_sha256": {
+    "/assignments/2/download": "e082cf8eaaa0dd8d6b9f9e4af3207e2f7b849b76d6f9a451b654e58d87a8337d",
+    "/submissions/2/download": "4882bae13b3d842ee0c6c6a8e7a9d6335d17613162464fba8728cc608acfa8fa"
+  },
+  "counts": {
+    "challenge_txt_count": 1,
+    "assignment_file_count": 2,
+    "submission_file_count": 2
+  }
+}

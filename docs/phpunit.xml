@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="C:\Work\Pen\Challenge1b_NguyenCongDung\phpunit.xml" tests="21" assertions="358" errors="0" failures="0" skipped="0" time="4.525325">
+    <testsuite name="Unit" tests="1" assertions="1" errors="0" failures="0" skipped="0" time="0.001363">
+      <testsuite name="Tests\Unit\ExampleTest" file="C:\Work\Pen\Challenge1b_NguyenCongDung\tests\Unit\ExampleTest.php" tests="1" assertions="1" errors="0" failures="0" skipped="0" time="0.001363">
+        <testcase name="test_that_true_is_true" file="C:\Work\Pen\Challenge1b_NguyenCongDung\tests\Unit\ExampleTest.php" line="12" class="Tests\Unit\ExampleTest" classname="Tests.Unit.ExampleTest" assertions="1" time="0.001363"/>
+      </testsuite>
+    </testsuite>
+    <testsuite name="Feature" tests="20" assertions="357" errors="0" failures="0" skipped="0" time="4.523962">
+      <testsuite name="Tests\Feature\ClassroomTest" file="C:\Work\Pen\Challenge1b_NguyenCongDung\tests\Feature\ClassroomTest.php" tests="19" assertions="356" errors="0" failures="0" skipped="0" time="4.477645">
+        <testcase name="test_guests_cannot_access_classroom" file="C:\Work\Pen\Challenge1b_NguyenCongDung\tests\Feature\ClassroomTest.php" line="62" class="Tests\Feature\ClassroomTest" classname="Tests.Feature.ClassroomTest" assertions="17" time="1.651048"/>
+        <testcase name="test_all_four_required_accounts_login_and_passwords_are_hashed" file="C:\Work\Pen\Challenge1b_NguyenCongDung\tests\Feature\ClassroomTest.php" line="70" class="Tests\Feature\ClassroomTest" classname="Tests.Feature.ClassroomTest" assertions="47" time="0.133064"/>
+        <testcase name="test_wrong_login_is_rejected" file="C:\Work\Pen\Challenge1b_NguyenCongDung\tests\Feature\ClassroomTest.php" line="84" class="Tests\Feature\ClassroomTest" classname="Tests.Feature.ClassroomTest" assertions="6" time="0.278374"/>
+        <testcase name="test_both_teachers_can_manage_students_but_not_teachers" file="C:\Work\Pen\Challenge1b_NguyenCongDung\tests\Feature\ClassroomTest.php" line="90" class="Tests\Feature\ClassroomTest" classname="Tests.Feature.ClassroomTest" assertions="16" time="0.117635"/>
+        <testcase name="test_students_cannot_manage_classmates_or_create_teacher_content" file="C:\Work\Pen\Challenge1b_NguyenCongDung\tests\Feature\ClassroomTest.php" line="108" class="Tests\Feature\ClassroomTest" classname="Tests.Feature.ClassroomTest" assertions="12" time="0.123862"/>
+        <testcase name="test_student_profile_only_allows_contact_and_password_changes" file="C:\Work\Pen\Challenge1b_NguyenCongDung\tests\Feature\ClassroomTest.php" line="122" class="Tests\Feature\ClassroomTest" classname="Tests.Feature.ClassroomTest" assertions="14" time="0.089660"/>
+        <testcase name="test_invalid_and_duplicate_student_data_is_rejected" file="C:\Work\Pen\Challenge1b_NguyenCongDung\tests\Feature\ClassroomTest.php" line="142" class="Tests\Feature\ClassroomTest" classname="Tests.Feature.ClassroomTest" assertions="10" time="0.112604"/>
+        <testcase name="test_every_role_can_view_all_users_and_profiles_without_passwords" file="C:\Work\Pen\Challenge1b_NguyenCongDung\tests\Feature\ClassroomTest.php" line="150" class="Tests\Feature\ClassroomTest" classname="Tests.Feature.ClassroomTest" assertions="63" time="0.285504"/>
+        <testcase name="test_message_sender_can_create_edit_delete_and_xss_is_escaped" file="C:\Work\Pen\Challenge1b_NguyenCongDung\tests\Feature\ClassroomTest.php" line="162" class="Tests\Feature\ClassroomTest" classname="Tests.Feature.ClassroomTest" assertions="12" time="0.110353"/>
+        <testcase name="test_recipient_and_teachers_cannot_edit_or_delete_others_messages" file="C:\Work\Pen\Challenge1b_NguyenCongDung\tests\Feature\ClassroomTest.php" line="178" class="Tests\Feature\ClassroomTest" classname="Tests.Feature.ClassroomTest" assertions="13" time="0.123545"/>
+        <testcase name="test_teachers_also_send_and_manage_their_own_messages" file="C:\Work\Pen\Challenge1b_NguyenCongDung\tests\Feature\ClassroomTest.php" line="189" class="Tests\Feature\ClassroomTest" classname="Tests.Feature.ClassroomTest" assertions="9" time="0.136744"/>
+        <testcase name="test_teacher_upload_and_all_roles_download_exact_assignment_bytes" file="C:\Work\Pen\Challenge1b_NguyenCongDung\tests\Feature\ClassroomTest.php" line="199" class="Tests\Feature\ClassroomTest" classname="Tests.Feature.ClassroomTest" assertions="30" time="0.231513"/>
+        <testcase name="test_submission_privacy_replacement_and_teacher_download" file="C:\Work\Pen\Challenge1b_NguyenCongDung\tests\Feature\ClassroomTest.php" line="212" class="Tests\Feature\ClassroomTest" classname="Tests.Feature.ClassroomTest" assertions="26" time="0.290979"/>
+        <testcase name="test_student_deletion_cleans_submission_files_and_related_messages" file="C:\Work\Pen\Challenge1b_NguyenCongDung\tests\Feature\ClassroomTest.php" line="237" class="Tests\Feature\ClassroomTest" classname="Tests.Feature.ClassroomTest" assertions="8" time="0.152373"/>
+        <testcase name="test_upload_rejects_executables_oversized_and_missing_files" file="C:\Work\Pen\Challenge1b_NguyenCongDung\tests\Feature\ClassroomTest.php" line="250" class="Tests\Feature\ClassroomTest" classname="Tests.Feature.ClassroomTest" assertions="10" time="0.110179"/>
+        <testcase name="test_challenge_persists_only_original_upload_not_answer_copies" file="C:\Work\Pen\Challenge1b_NguyenCongDung\tests\Feature\ClassroomTest.php" line="260" class="Tests\Feature\ClassroomTest" classname="Tests.Feature.ClassroomTest" assertions="25" time="0.206684"/>
+        <testcase name="test_invalid_challenge_names_and_content_are_rejected" file="C:\Work\Pen\Challenge1b_NguyenCongDung\tests\Feature\ClassroomTest.php" line="286" class="Tests\Feature\ClassroomTest" classname="Tests.Feature.ClassroomTest" assertions="21" time="0.117520"/>
+        <testcase name="test_real_utf8_poem_upload_is_accepted_regardless_of_text_mime_guess" file="C:\Work\Pen\Challenge1b_NguyenCongDung\tests\Feature\ClassroomTest.php" line="296" class="Tests\Feature\ClassroomTest" classname="Tests.Feature.ClassroomTest" assertions="6" time="0.105462"/>
+        <testcase name="test_private_paths_are_not_public_and_security_headers_exist" file="C:\Work\Pen\Challenge1b_NguyenCongDung\tests\Feature\ClassroomTest.php" line="318" class="Tests\Feature\ClassroomTest" classname="Tests.Feature.ClassroomTest" assertions="11" time="0.100544"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\ExampleTest" file="C:\Work\Pen\Challenge1b_NguyenCongDung\tests\Feature\ExampleTest.php" tests="1" assertions="1" errors="0" failures="0" skipped="0" time="0.046316">
+        <testcase name="test_the_application_returns_a_successful_response" file="C:\Work\Pen\Challenge1b_NguyenCongDung\tests\Feature\ExampleTest.php" line="13" class="Tests\Feature\ExampleTest" classname="Tests.Feature.ExampleTest" assertions="1" time="0.046316"/>
+      </testsuite>
+    </testsuite>
+  </testsuite>
+</testsuites>

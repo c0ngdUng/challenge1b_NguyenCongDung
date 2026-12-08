@@ -1,0 +1,15 @@
+{
+  "url": "https://challenge1b-ncd-production.up.railway.app",
+  "checked_at": "2026-12-08T05:24:14.983931+00:00",
+  "checks": [
+    "teacher1 login PASS",
+    "teacher2 login PASS",
+    "student1 login PASS",
+    "student2 login PASS",
+    "All four accounts view directory and all profiles PASS",
+    "Teacher2 CRUD and student denial PASS",
+    "Message sender ownership across all roles PASS",
+    "Submission list and direct download private for both students PASS"
+  ],
+  "passed": true
+}

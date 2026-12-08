@@ -1,0 +1,54 @@
+{
+  "base_url": "https://challenge1b-ncd-production.up.railway.app",
+  "chapters": [
+    {
+      "start_seconds": 0.5,
+      "title": "01. Website public: teacher1 đăng nhập và xem tổng quan"
+    },
+    {
+      "start_seconds": 9.0,
+      "title": "02. Giáo viên thêm, sửa, xóa sinh viên đủ năm trường"
+    },
+    {
+      "start_seconds": 22.8,
+      "title": "03. Danh sách, hồ sơ; giáo viên gửi, sửa, xóa lời nhắn"
+    },
+    {
+      "start_seconds": 34.1,
+      "title": "04. Giáo viên upload file đề bài tập"
+    },
+    {
+      "start_seconds": 40.8,
+      "title": "05. Giáo viên tạo challenge: upload TXT tên không dấu và nhập gợi ý"
+    },
+    {
+      "start_seconds": 50.2,
+      "title": "06. Student1 đăng nhập và sửa email, điện thoại, mật khẩu"
+    },
+    {
+      "start_seconds": 65.2,
+      "title": "07. Sinh viên xem thành viên, gửi/sửa/xóa lời nhắn của mình"
+    },
+    {
+      "start_seconds": 74.5,
+      "title": "08. Sinh viên tải đề đúng nội dung và nộp bài tương ứng"
+    },
+    {
+      "start_seconds": 83.1,
+      "title": "09. Sinh viên giải đố: sai không lộ nội dung, đúng trả bài thơ"
+    },
+    {
+      "start_seconds": 94.3,
+      "title": "10. Student2: không thấy bài làm người khác và bị chặn URL danh sách"
+    },
+    {
+      "start_seconds": 106.5,
+      "title": "11. Teacher2 xem danh sách và tải bài làm student1"
+    }
+  ],
+  "video": "c0ngdUng_demochallenge1.mp4",
+  "assignment_path": "/assignments/2",
+  "challenge_path": "/challenges/1",
+  "browser_errors": [],
+  "passed": true
+}

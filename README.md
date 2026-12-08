@@ -10,6 +10,15 @@ Giao diện HTML/Blade, CSS và JavaScript thuần; Node không bắt buộc ở
 - Báo cáo phân tích và bằng chứng: thư mục `docs/`.
 - Video: `c0ngdUng_demochallenge1.mp4`, xem GitHub Release bàn giao.
 
+[Báo cáo PDF](docs/Challenge1b_PhanTich_Va_BaoCao_NguyenCongDung.pdf) ·
+[Báo cáo Word](docs/Challenge1b_PhanTich_Va_BaoCao_NguyenCongDung.docx) ·
+[Tải video và bộ bàn giao](https://github.com/c0ngdUng/challenge1b_NguyenCongDung/releases/tag/v1.0.0)
+
+Nghiệm thu: **21 test, 358 assertion đạt** trên MySQL; video đủ 11 chương thao
+tác thực trên Railway. Đã kiểm tra public HTTPS, bốn tài khoản, quyền tải bài
+làm, CSRF và bảo toàn dữ liệu/file sau restart có xác nhận tiến trình mới.
+Chi tiết có trong `docs/verification.json` và báo cáo.
+
 ## Tài khoản bắt buộc
 
 | Vai trò | Tên đăng nhập | Mật khẩu |
