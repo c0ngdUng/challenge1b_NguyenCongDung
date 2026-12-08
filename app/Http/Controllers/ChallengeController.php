@@ -26,7 +26,7 @@ class ChallengeController extends Controller
     {
         $data = $request->validate([
             'hint' => ['required', 'string', 'max:3000'],
-            'answer_file' => ['required', 'file', 'mimes:txt', 'extensions:txt', 'max:1024'],
+            'answer_file' => ['required', 'file', 'extensions:txt', 'max:1024'],
         ]);
         $file = $request->file('answer_file');
         $filename = $file->getClientOriginalName();

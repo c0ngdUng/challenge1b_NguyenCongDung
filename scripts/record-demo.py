@@ -119,6 +119,7 @@ with sync_playwright() as p:
     upload(page, "file", "de bai laravel.txt", assignment_content)
     pause(page)
     page.get_by_role("button", name="Đăng bài tập", exact=True).click()
+    assert not page.locator('.notice.error').count(), page.locator('.notice.error').all_text_contents()
     assignment_path = page.url.removeprefix(BASE)
     pause(page)
 
@@ -132,6 +133,7 @@ with sync_playwright() as p:
     upload(page, "answer_file", answer + ".txt", poem)
     pause(page, 4)
     page.get_by_role("button", name="Tạo thử thách", exact=True).click()
+    assert not page.locator('.notice.error').count(), page.locator('.notice.error').all_text_contents()
     challenge_path = page.url.removeprefix(BASE)
     pause(page)
     logout(page)

@@ -293,6 +293,28 @@ class ClassroomTest extends TestCase
         $this->assertDatabaseCount('challenges', 0);
     }
 
+    public function test_real_utf8_poem_upload_is_accepted_regardless_of_text_mime_guess(): void
+    {
+        $temporaryFile = tempnam(sys_get_temp_dir(), 'poem');
+        $filename = 'poem '.bin2hex(random_bytes(8)).'.txt';
+        $content = "Mỗi ngày học một điều hay,\nCùng nhau góp nhặt, dựng xây ước mơ.\nBạn bè chung một trang vở,\nTri thức mở lối, đón chờ ngày mai.";
+        file_put_contents($temporaryFile, $content);
+        try {
+            // Real UploadedFile exercises libmagic; fake()->createWithContent
+            // supplies a MIME based on extension and misses poetry classified as text/x-asm.
+            $file = new UploadedFile($temporaryFile, $filename, 'text/plain', null, true);
+            $this->actingAs($this->user('teacher1'))->post('/challenges', [
+                'hint' => 'Nhớ tên file vừa tải lên.', 'answer_file' => $file,
+            ])->assertSessionHasNoErrors()->assertRedirect();
+            $challenge = Challenge::firstOrFail();
+            $this->assertSame($content, Storage::disk('local')->get('challenges/'.$challenge->storage_key.'/'.$filename));
+        } finally {
+            if (file_exists($temporaryFile)) {
+                unlink($temporaryFile);
+            }
+        }
+    }
+
     public function test_private_paths_are_not_public_and_security_headers_exist(): void
     {
         $this->get('/login')->assertHeader('X-Content-Type-Options', 'nosniff')->assertHeader('X-Frame-Options', 'DENY');
